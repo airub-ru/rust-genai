@@ -196,6 +196,11 @@ pub enum AdapterKind {
 	/// Uses `INFER_API_KEY`. Embeddings are not supported.
 	Infer,
 
+	/// airub: OpenAI-compatible API for GPT, Claude, Gemini, Grok and more, selected via the `airub::` namespace.
+	/// Example: `airub::claude-sonnet-5-5`. Website: <https://airub.ru>.
+	/// Uses `AIRUB_API_KEY`. Embeddings are not supported.
+	Airub,
+
 	/// For MiniMax (Anthropic-compatible protocol)
 	MiniMax,
 
@@ -257,6 +262,7 @@ adapter_kind_str_maps! {
 	Atlara             => "Atlara",             "atlara",              adapters::all_adapters::AtlaraAdapter;
 	IteraCompute       => "IteraCompute",       "iteracompute",        adapters::all_adapters::IteraComputeAdapter;
 	Infer              => "Infer",              "infer",               adapters::all_adapters::InferAdapter;
+	Airub              => "Airub",              "airub",               adapters::all_adapters::AirubAdapter;
 	MiniMax            => "MiniMax",            "minimax",             adapters::all_adapters::MiniMaxAdapter;
 }
 
